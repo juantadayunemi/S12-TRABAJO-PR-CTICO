@@ -1,0 +1,7 @@
+ultralytics
+opencv-python
+cvzone
+pandas
+ultralytics
+opencv-python
+streamlit

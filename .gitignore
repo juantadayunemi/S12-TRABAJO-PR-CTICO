@@ -1,0 +1,27 @@
+# Entorno virtual
+venv/
+env/
+
+# Archivos compilados de Python
+__pycache__/
+*.py[cod]
+
+# Archivos temporales
+*.log
+*.tmp
+*.bak
+
+# Configuración del sistema o IDE
+.vscode/
+.idea/
+
+# Archivos de cache de Streamlit
+.streamlit/
+
+# Datos grandes o sensibles
+*.csv
+*.json
+*.h5
+*.pt
+models/
+media/
